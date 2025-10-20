@@ -1,0 +1,5 @@
+{
+  "name": "AI Virtual Try-On",
+  "description": "Upload a photo of a model and an image of clothing to generate a virtual try-on image using AI. See how an outfit looks on a person without a physical fitting.",
+  "requestFramePermissions": []
+}
